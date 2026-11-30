@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fun-Student</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+<div id="loginScreen" class="screen active">
+    <div class="card">
+        <h2>Вход</h2>
+
+        <form id="loginForm">
+            <input
+                    id="emailInput"
+                    type="email"
+                    class="input"
+                    placeholder="Введите email"
+                    autocomplete="username"
+                    required
+            />
+
+            <input
+                    id="passwordInput"
+                    type="password"
+                    class="input"
+                    placeholder="Введите пароль"
+                    autocomplete="current-password"
+                    required
+            />
+
+            <button id="loginBtn" type="submit" class="btn">
+                Войти
+            </button>
+
+            <p id="loginError" class="error hidden" role="alert"></p>
+        </form>
+    </div>
+</div>
+
+
+
+<div id="adminScreen" class="screen">
+    <div class="card wide">
+        <h2>Панель администратора</h2>
+
+        <div class="admin-controls">
+            <div class="control-row">
+                <input id="adminNameInput" type="text" class="input" placeholder="Имя ученика" />
+                <button id="addStudentBtn" class="btn">Добавить</button>
+                <button id="deleteStudentBtn" class="btn btn-danger">Удалить</button>
+            </div>
+
+            <div class="control-row">
+                <input id="adminSearchInput" type="text" class="input" placeholder="Поиск ученика" />
+                <button id="adminSearchBtn" class="btn">Найти</button>
+            </div>
+        </div>
+
+        <div class="results-section">
+            <p class="label">Результаты поиска:</p>
+            <div id="adminSearchResult" class="result-box"></div>
+
+            <p class="label">Все ученики:</p>
+            <div id="adminAllStudents" class="result-box"></div>
+        </div>
+    </div>
+</div>
+
+<div id="teacherScreen" class="screen">
+    <div class="card">
+        <h2>Панель учителя</h2>
+        <div class="control-row">
+            <input id="searchInput" type="text" class="input" placeholder="Поиск ученика" />
+            <button id="searchBtn" class="btn">Найти</button>
+        </div>
+
+        <div class="results-section">
+            <div id="searchResult" class="result-box"></div>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
